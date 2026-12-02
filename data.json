@@ -822,6 +822,16 @@
    "realUnit": 514,
    "bought": true,
    "notes": ""
+  },
+  {
+   "id": "imx6nw9jy",
+   "category": "Reforma",
+   "name": "Carreto",
+   "qty": 1,
+   "estUnit": 45.9,
+   "realUnit": 45.9,
+   "bought": true,
+   "notes": ""
   }
  ],
  "priorities": [
@@ -974,5 +984,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-02T21:52:23.905Z"
+ "updatedAt": "2026-12-02T21:52:55.874Z"
 }
