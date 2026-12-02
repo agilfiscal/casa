@@ -812,6 +812,16 @@
    "realUnit": 57,
    "bought": true,
    "notes": ""
+  },
+  {
+   "id": "imx6nv7vt",
+   "category": "Reforma",
+   "name": "Porta do Banheiro",
+   "qty": 1,
+   "estUnit": 514,
+   "realUnit": 514,
+   "bought": false,
+   "notes": ""
   }
  ],
  "priorities": [
@@ -964,5 +974,5 @@
    ]
   }
  ],
- "updatedAt": "2026-11-25T21:00:12.686Z"
+ "updatedAt": "2026-12-02T21:52:11.441Z"
 }
