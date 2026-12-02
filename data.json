@@ -820,7 +820,7 @@
    "qty": 1,
    "estUnit": 514,
    "realUnit": 514,
-   "bought": false,
+   "bought": true,
    "notes": ""
   }
  ],
@@ -974,5 +974,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-02T21:52:11.441Z"
+ "updatedAt": "2026-12-02T21:52:23.905Z"
 }
