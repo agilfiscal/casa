@@ -789,7 +789,7 @@
    "name": "Mão de obra",
    "qty": 1,
    "estUnit": 5000,
-   "realUnit": 1500,
+   "realUnit": 3000,
    "bought": false,
    "notes": ""
   },
@@ -831,6 +831,16 @@
    "estUnit": 45.9,
    "realUnit": 45.9,
    "bought": true,
+   "notes": ""
+  },
+  {
+   "id": "imxmdbggq",
+   "category": "Reforma",
+   "name": "",
+   "qty": 1,
+   "estUnit": 0,
+   "realUnit": null,
+   "bought": false,
    "notes": ""
   }
  ],
@@ -984,5 +994,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-02T21:52:55.874Z"
+ "updatedAt": "2026-12-13T21:41:19.113Z"
 }
