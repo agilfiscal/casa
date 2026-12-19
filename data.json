@@ -788,8 +788,8 @@
    "category": "Reforma",
    "name": "Mão de obra",
    "qty": 1,
-   "estUnit": 5000,
-   "realUnit": 3000,
+   "estUnit": 4500,
+   "realUnit": 3500,
    "bought": false,
    "notes": ""
   },
@@ -994,5 +994,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-13T21:41:19.113Z"
+ "updatedAt": "2026-12-19T01:09:15.963Z"
 }
